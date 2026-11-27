@@ -6,9 +6,9 @@ Mouse click sound.
 
 Convert python script to .exe with Windows pyinstaller (you need Python 3 for Windows):
 ```
-python3 -m pip install pyinstaller pygame pynput
+python3 -m pip install pyinstaller pygame
 # or
-python3 -m pip install pyinstaller pygame-ce pynput
+python3 -m pip install pyinstaller pygame-ce
 pyinstaller --noconfirm --onefile --noconsole my-click.py
 ```
 
@@ -20,4 +20,6 @@ volume=15
 
 Put the config and sound files in proper folder.
 
-It can run on Mac OS but opens console. You can figure it out how to run it in the background.
+It can run on Mac OS but opens console. You can figure it out how to run it in the background. On Mac OS also install pynput.
+
+On Windows mouse clicks are read via Raw Input (no global mouse hook), so Bluetooth and wireless mice are not slowed down.
